@@ -25,8 +25,8 @@ Drag Animator Controller to the GameObject in the Inspector.
 
 ## Program:
 
-#### Developed by: Rifana barveen M
-#### Reg no: 212225040336
+#### Developed by: KALPANA M
+#### Reg no: 212225240064
 
 ## PlayerController:
 ```c#
